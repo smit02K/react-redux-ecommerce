@@ -118,3 +118,4 @@ Then share the repository URL for review.
 
 - DummyJSON is a mock API: cart "orders" are not persisted server-side, so "Place order" simply confirms and clears the local cart.
 - The auth token is stored in `localStorage` for simplicity, as the assignment specifies. For production, an httpOnly cookie is generally preferred to mitigate XSS risk.
+"# react-redux-ecommerce" 
